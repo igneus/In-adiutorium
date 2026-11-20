@@ -62,6 +62,13 @@ describe LilyPondMusic do
         s.number.should eq i+1
       end
     end
+
+    it 'handles input with no scores' do
+      msrc = '\version "2.12.0"'
+      m = LilyPondMusic.new msrc
+
+      m.scores.should be_empty
+    end
   end
 end
 
