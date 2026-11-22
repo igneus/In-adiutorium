@@ -1190,6 +1190,30 @@
   }
 }
 
+\score {
+  \relative c' {
+    \choralniRezim
+    c4 d d( f) f \barMin g( f) g a g g \barMaior
+    a a a g f g d-- d
+    d e d c \barMin
+    e f d d \barFinalis
+  }
+  \addlyrics {
+    Já jsem ces -- ta, prav -- da a ži -- vot.
+    Ni -- kdo ne -- při -- chá -- zí k_Ot -- ci
+    než skr -- ze mne.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "I"
+    differentia = "D"
+    psalmus = ""
+    id = "vben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
 \pageBreak
 
 \score {
