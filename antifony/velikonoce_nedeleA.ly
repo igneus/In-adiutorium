@@ -183,12 +183,12 @@
 }
 
 \score {
-  \relative c'' {
+  \relative c' {
     \choralniRezim
-    c4 c a( b) g \barMin a( g) f a a( g) g \barMaior
-    a g a c c c c( d) c
-    b a g a \barMin
-    b a g g \barFinalis
+    c4 d d( f) f \barMin g( f) g a g g \barMaior
+    a a a g f g d-- d
+    d e d c \barMin
+    e f d d \barFinalis
   }
   \addlyrics {
     Já jsem ces -- ta, prav -- da a ži -- vot.
@@ -198,10 +198,9 @@
   }
   \header {
     quid = "ant. k Benedictus"
-    modus = "VIII"
-    differentia = "c"
+    modus = "I"
+    differentia = "D"
     psalmus = ""
-    placet = "nevím"
     id = "vben"
     piece = \markup {\sestavTitulekBezZalmu}
   }

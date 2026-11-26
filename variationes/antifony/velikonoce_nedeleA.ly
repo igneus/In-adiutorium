@@ -1095,7 +1095,7 @@
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4 c a( b) g \barMin a( g) f a a( g) g \barMaior
     \mark\sipka a g a c c c c( d) c
@@ -1192,6 +1192,7 @@
 
 \score {
   \relative c' {
+    \zvyraznovacModry
     \choralniRezim
     c4 d d( f) f \barMin g( f) g a g g \barMaior
     a a a g f g d-- d
