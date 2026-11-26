@@ -162,19 +162,18 @@
 }
 
 \score {
-  \relative c'' {
+  \relative c' {
     \choralniRezim
-    c4 a( c) c d( e) c( b c) c \barMin b c c a g f g g \barFinalis
+    f4-- g f g( a) g g \barMin g a a g f g( a) f f \barFinalis
   }
   \addlyrics {
     Bůh změ -- ní náš o -- sud, a bu -- de -- me se ra -- do -- vat.
   }
   \header {
     quid = "2. ant."
-    modus = "VIII"
-    differentia = "c"
+    modus = "VI"
+    differentia = "F"
     psalmus = "Žalm 53"
-    placet = "zejm _osud_ je spíš už přetížené"
     id = "up-ant2"
     piece = \markup {\sestavTitulek}
   }

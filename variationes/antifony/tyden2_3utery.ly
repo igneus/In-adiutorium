@@ -718,6 +718,7 @@
 
 \score {
   \relative c'' {
+    \zvyraznovacSedy
     \choralniRezim
     c4 a( c) c d( e) c( b c) c \barMin b c c a g f g g \barFinalis
   }
@@ -729,6 +730,7 @@
     modus = "VIII"
     differentia = "c"
     psalmus = "Žalm 53"
+    placet = "zejm. _osud_ je spíš už přetížené"
     id = "up-ant2"
     piece = \markup {\sestavTitulek}
   }
@@ -1084,7 +1086,6 @@
 }
 \score {
   \relative c' {
-    \zvyraznovacZelenyII
     \choralniRezim
     f4 g f g( a) g g \barMin g a g f g g f f \barFinalis
   }
@@ -1103,11 +1104,12 @@
 
 \score {
   \relative c' {
+    \zvyraznovacModry
     \choralniRezim
-    f4 g f g( a) g g \barMin g a \mark\sipka a g f g( a) f f \barFinalis
+    f4-- g f g( a) g g \barMin g a \mark\sipka a g f g( a) f f \barFinalis
   }
   \addlyrics {
-    Bůh změ -- ní náš o -- sud a bu -- de -- me se ra -- do -- vat.
+    Bůh změ -- ní náš o -- sud, a bu -- de -- me se ra -- do -- vat.
   }
   \header {
     quid = "2. ant."
@@ -1440,6 +1442,60 @@
     \zvyraznovacModry
     \choralniRezim
     f4 g g a a a g a g( f) f \barMin \mark\sipka g a f \barFinalis
+  }
+  \addlyrics {
+    Shro -- maž -- ďuj -- te si po -- kla -- dy v_ne -- bi, pra -- ví Pán.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = "Žalm 49-II"
+    id = "ne-ant2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 g g a a a g a \mark\sipka c( a) a \barMin g( f) g f \barFinalis
+  }
+  \addlyrics {
+    Shro -- maž -- ďuj -- te si po -- kla -- dy v_ne -- bi, pra -- ví Pán.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = "Žalm 49-II"
+    id = "ne-ant2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 g g a a \barMin a( c) a g a( g f) f \barMin g a f \barFinalis
+  }
+  \addlyrics {
+    Shro -- maž -- ďuj -- te si po -- kla -- dy v_ne -- bi, pra -- ví Pán.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = "Žalm 49-II"
+    id = "ne-ant2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 g g a a \barMin a g f g( f d) d \barMin f( g) g f \barFinalis
   }
   \addlyrics {
     Shro -- maž -- ďuj -- te si po -- kla -- dy v_ne -- bi, pra -- ví Pán.
