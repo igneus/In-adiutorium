@@ -3514,6 +3514,38 @@ doxologieResponsoriumVI = {}
     }
   }
 
+  \score {
+    \relative c' {
+      \choralniRezim
+
+      % R
+      \neviditelna f
+      f4 f f f f f f f g f f f g( a) a( g) \barMax
+      g g g f g( a) g( f) d f( g) g f \barFinalis
+      % V
+      \neviditelna g
+      a a a g( a) g \barMin g \mark\sipka g f g( a) a( g) \barMax
+      % R
+      \neviditelna g
+      g g g f g( a) g( f) d f( g) g f \barFinalis
+      % Slava
+      %\doxologieResponsoriumVI
+    }
+    \addlyrics {
+      \Response Bo -- že, o -- pat -- ruj mě ja -- ko zří -- tel -- ni -- ci o -- ka,_*
+      do stí -- nu svých pe -- ru -- tí mě u -- kryj.
+      \Verse Po -- přej mi slu -- chu, slyš mé vo -- lá -- ní,_*
+      \Response do stí -- nu svých pe -- ru -- tí mě u -- kryj.
+      \textRespDoxologie
+    }
+    \header {
+      quid = "resp."
+      modus = "VI"
+      id = "2st-ne"
+      piece = \markup\sestavTitulekResp
+    }
+  }
+
   \pageBreak
 
   \markup\nadpisDen{"čtvrtek"}
