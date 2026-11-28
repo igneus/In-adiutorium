@@ -886,7 +886,7 @@
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4( d) d \barMin f d d g f e d d \barMaior
     \mark\sipka c b g a( g) g \barFinalis
@@ -1050,6 +1050,34 @@
     differentia = "c"
     psalmus = ""
     id = "invit"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\markup\aktualisace
+
+\markup\justify{
+  (Ano, vracím se k melodii závěru, kterou jsem před časem zavrhl.
+  S explicitní rytmisací mě neuráží a je lepší než alternativy.)
+}
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    c4( d) d \barMin d d c d e e d d \barMaior
+    c d c b( g a4.) g4 \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
+    on je Král slá -- vy.
+  }
+  \header {
+    quid = "ant."
+    modus = "VII"
+    differentia = "c"
+    psalmus = ""
+    id = "invit"
+    fial = "mezidobi_kristakrale.ly#invit?zacatek=19"
     piece = \markup {\sestavTitulekBezZalmu}
   }
 }

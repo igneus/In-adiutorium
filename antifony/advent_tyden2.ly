@@ -341,11 +341,11 @@
 \score {
   \relative c'' {
     \choralniRezim
-    g4 g g( a) a \barMin
+    g4 a a( c) c \barMin
     c c c b a g( a) g \barMaior
     c c( d c a) a \barMin
-    c c c a g
-    f a a( g) g \barFinalis
+    c c c b g
+    a g f( g) g \barFinalis
   }
   \addlyrics {
     Bu -- de se -- dět

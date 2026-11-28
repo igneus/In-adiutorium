@@ -559,7 +559,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     g4 a c( b) c( d) d \barMin
     d c d( e) e d d \barMaior
@@ -588,6 +588,31 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     g4 a c( b) c( d) d \barMin
     d c d( e) e d d \barMaior
     \mark\sipka c d e e d c b c a( g) g \barMin
+    a a g f g( a) g g \barFinalis
+  }
+  \addlyrics {
+    Je -- ho krá -- lov -- ství
+    je krá -- lov -- ství věč -- né;
+    všich -- ni krá -- lo -- vé mu bu -- dou slou -- žit
+    a bu -- dou ho po -- slou -- chat.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VII"
+    differentia = "a"
+    psalmus = "Žalm 117"
+    id = "1ne-a2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    g4 a c( b) c( d) d \barMin
+    d c d( e) e d d \barMaior
+    \mark\sipka d d e e d c b c a( g) g \barMin
     a a g f g( a) g g \barFinalis
   }
   \addlyrics {
@@ -1288,6 +1313,33 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
   }
 }
 
+\score {
+  \relative c'' {
+    \choralniRezim
+    a4 a g a c( d a) \barMin
+    c b a \mark\sipka g a( b) a a \barMaior
+    \mark\sipka g a a c c \barMin c d d d d c d d e e \barMaior
+    e e e d( b) c( b) a \barMin
+    b g g b a a \barMaior
+    b c a( g) a \barFinalis
+  }
+  \addlyrics {
+    Pán Bůh mu dá trůn
+    je -- ho před -- ka Da -- vi -- da;
+    bu -- de kra -- lo -- vat nad Ja -- ku -- bo -- vým ro -- dem na -- vě -- ky
+    a je -- ho krá -- lov -- ství ne -- bu -- de mít kon -- ce.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = "Magnificat"
+    id = "1ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
 \pageBreak
 
 \markup {\nadpisHodinka {"invitatorium"}}
@@ -1383,7 +1435,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 }
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4( d) d \barMin f d d g f e d d \barMaior
     c d c b( g a4.) g \barFinalis
@@ -1397,6 +1449,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     modus = "VII"
     differentia = "c"
     psalmus = ""
+    placet = "spíš lépe - zejm. ten kvartový skok nad recitandu pryč"
     id = "invit"
     piece = \markup {\sestavTitulekBezZalmu}
   }
@@ -1464,10 +1517,30 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 
 \score {
   \relative c'' {
-    \zvyraznovacZelenyII
     \choralniRezim
     c4( d) d \barMin \mark\sipka d d c d e e d d \barMaior
     c b g a( g) g \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
+    on je Král krá -- lů.
+  }
+  \header {
+    quid = "ant."
+    modus = "VII"
+    differentia = "c"
+    psalmus = ""
+    id = "invit"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    c4( d) d \barMin d d c d e e d d \barMaior
+    \mark\sipka c d c b( g a4.) g \barFinalis
   }
   \addlyrics {
     Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
@@ -1581,6 +1654,46 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     quid = "ant."
     modus = "VII"
     differentia = "d"
+    psalmus = ""
+    id = "invit"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 f g g( a) a \barMin a g f g( a g) g \barMaior
+    f d f g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
+    on je Král krá -- lů.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "invit"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 f g g( a) a \barMin a g f \mark\sipka g g \barMaior
+    a g f g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
+    on je Král krá -- lů.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
     psalmus = ""
     id = "invit"
     piece = \markup {\sestavTitulekBezZalmu}
@@ -1864,6 +1977,47 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
   }
 }
 
+\score {
+  \relative c' {
+    \choralniRezim
+
+    % R
+    \neviditelna d
+    d4 d \mark\sipka c d( e f d) d \barMin f g a( g a) c( b a b) b( a) \barMaior
+    \mark\sipka g a( c) c b c a( g f) \barMaior
+    c' b c d b d d c \barMax
+
+    c c c b( c b g) f g a( g a) a( g) \barMaior
+    f( a f) e d e( d c) d \barFinalis
+    % V
+    \neviditelna a
+    a'( d c) a( b g) a \barMin a a( b g) a( c d) c c( a) \barMaior
+    c b c b g a \barMaior
+    f g a a( b) a b c d c c( d) d( c) \barMax
+    % R
+    \neviditelna a
+    c c c b( c b g) f g a( g a) a( g) \barMaior
+    f( a f) e d e( d c) d \barFinalis
+  }
+  \addlyrics {
+    \Response Li -- dé u -- vi -- dí Sy -- na člo -- vě -- ka
+    při -- chá -- zet v_ob -- la -- cích
+    s_ve -- li -- kou mo -- cí a slá -- vou._*
+
+    Je -- mu buď slá -- va a vlá -- da na věč -- né vě -- ky!
+    \Verse Shro -- máž -- dí své vy -- vo -- le -- né
+    ze čtyř svě -- to -- vých stran,
+    od kon -- čin ze -- mě až po ko -- nec ne -- be._*
+    \Response Je -- mu buď slá -- va a vlá -- da na věč -- né vě -- ky!
+  }
+  \header {
+    quid = "1. resp."
+    modus = "I"
+    id = "mc-resp1"
+    piece = \markup {\sestavTitulekResp}
+  }
+}
+
 \pageBreak
 
 \score {
@@ -1906,7 +2060,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
 
     % R
@@ -1923,6 +2077,43 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     % R
     \neviditelna a
     g f g \mark\sipka g( a) g g( f d) \barMin f g a g( f) f \barFinalis
+  }
+  \addlyrics {
+    \Response Teď se u -- jal vlá -- dy nad tím -- to svě -- tem
+    náš Pán
+    a je -- ho Po -- ma -- za -- ný_*
+    a bu -- de kra -- lo -- vat na věč -- né vě -- ky!
+    \Verse Před ním se sklo -- ní všech -- na lid -- ská po -- ko -- le -- ní,
+    pro -- to -- že Hos -- po -- di -- nu ná -- le -- ží vlá -- da._*
+    \Response a bu -- de kra -- lo -- vat na věč -- né vě -- ky!
+  }
+  \header {
+    quid = "2. resp."
+    modus = "VI"
+    id = "mc-resp2"
+    piece = \markup {\sestavTitulekResp}
+  }
+}
+
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+
+    % R
+    \neviditelna f
+    f4 g a f g4. f \barMin f4 e c d c \barMin
+    c c( d f) \barMaior
+    f g a g f g g \barMax
+
+    g f g g( a) g g( f d) \barMin f g a g( f) f \barFinalis
+    % V
+    \neviditelna a
+    a4 a a g( f d e) e( d) \barMin f g a a c b a( b) a \barMaior
+    a \mark\sipka g f g a g g \barMin f g f g a \barMax
+    % R
+    \neviditelna a
+    g f g g( a) g g( f d) \barMin f g a g( f) f \barFinalis
   }
   \addlyrics {
     \Response Teď se u -- jal vlá -- dy nad tím -- to svě -- tem
@@ -2557,6 +2748,28 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 \score {
   \relative c'' {
     \choralniRezim
+    c4 b c d4( e d4.) d \barMin
+    c4( d) c b a( g) g \barMaior
+    \mark\sipka f a c b a( b) a( g) g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tus je Krá -- lem
+    ce -- lé -- ho svě -- ta
+    a pů -- vod -- cem po -- ko -- je.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VII"
+    differentia = "c"
+    psalmus = "Dan 3-III"
+    id = "rch-a2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
     c4 c c d( e) d \barMin
     c( b) a c b( a) a \barMaior
     g f( g) a a c( b) a( g) g \barFinalis
@@ -2626,6 +2839,28 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     c4 b a g( a) g \barMin
     g f g g( a) a \barMaior
     c b( c) a g a g g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tus je Krá -- lem
+    ce -- lé -- ho svě -- ta
+    a pů -- vod -- cem po -- ko -- je.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VIII"
+    differentia = "c"
+    psalmus = "Dan 3-III"
+    id = "rch-a2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    c4 d d c c \barMin
+    c b g a( g) g \barMaior
+    f a c b a( b) a( g) g \barFinalis
   }
   \addlyrics {
     Kris -- tus je Krá -- lem
@@ -2764,7 +2999,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
 
     % R
@@ -2797,6 +3032,7 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 
 \score {
   \relative c' {
+    \zvyraznovacModry
     \choralniRezim
 
     % R
@@ -2992,6 +3228,72 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     \zvyraznovacModry
     \choralniRezim
     \mark\sipka d4 c d d( f) f \barMin g g f e d d \barMaior
+    f4 g f e( d c) \barMin d c e( f) d d \barFinalis
+  }
+  \addlyrics {
+    Pán je náš soud -- ce,
+    on nám dal svůj zá -- kon;
+    Pán je náš král,
+    on nás za -- chrá -- ní.
+  }
+  \header {
+    quid = "ant. dopoledne"
+    modus = "II"
+    differentia = "D"
+    psalmus = ""
+    id = "tercie"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 c d d( f) f \barMin g g f e d d \barMaior
+    \mark\sipka d4 c d f \barMin g f e( d) c( d) d \barFinalis
+  }
+  \addlyrics {
+    Pán je náš soud -- ce,
+    on nám dal svůj zá -- kon;
+    Pán je náš král,
+    on nás za -- chrá -- ní.
+  }
+  \header {
+    quid = "ant. dopoledne"
+    modus = "II"
+    differentia = "D"
+    psalmus = ""
+    id = "tercie"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 c d d( f) f \barMin g g f e d d \barMaior
+    \mark\sipka f4 e f d \barMin e c e( f) d d \barFinalis
+  }
+  \addlyrics {
+    Pán je náš soud -- ce,
+    on nám dal svůj zá -- kon;
+    Pán je náš král,
+    on nás za -- chrá -- ní.
+  }
+  \header {
+    quid = "ant. dopoledne"
+    modus = "II"
+    differentia = "D"
+    psalmus = ""
+    id = "tercie"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 c d d( f) f \barMin \mark\sipka g f e f d d \barMaior
     f4 g f e( d c) \barMin d c e( f) d d \barFinalis
   }
   \addlyrics {
@@ -4296,6 +4598,28 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
 \score {
   \relative c'' {
     \choralniRezim
+    g4 a c c d c d d( e c) \barMin
+    d \mark\sipka d c b a( b) a( g) g \barMin
+    a f g \barFinalis
+  }
+  \addlyrics {
+    Je mi dá -- na veš -- ke -- rá moc
+    na ne -- bi i na ze -- mi,
+    pra -- ví Pán.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = "Magnificat"
+    id = "2ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
     g4 a a( c) c d( e) d c c( d) \barMin
     d d c b c( a) a( g) g \barMin
     a f g \barFinalis
@@ -4353,6 +4677,28 @@ bylo v první redakci tohoto oficia víc - tvořily jakýsi jeho hudební motiv.
     quid = "ant. k Magnificat"
     modus = "VII"
     differentia = "a"
+    psalmus = "Magnificat"
+    id = "2ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c( d) d \barMin d c e-- d \barMaior
+    e f e d c( b) a( g) g \barMin
+    a( c) a a \barFinalis
+  }
+  \addlyrics {
+    Je mi dá -- na veš -- ke -- rá moc
+    na ne -- bi i na ze -- mi,
+    pra -- ví Pán.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "IV alt"
+    differentia = "A"
     psalmus = "Magnificat"
     id = "2ne-amag"
     piece = \markup {\sestavTitulekBezZalmu}

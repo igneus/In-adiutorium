@@ -136,8 +136,8 @@
 \score {
   \relative c'' {
     \choralniRezim
-    c4( d) d \barMin f d d g f e d d \barMaior
-    c b g a( g) g \barFinalis
+    c4( d) d \barMin d d c d e e d d \barMaior
+    c d c b( g a4.) g4 \barFinalis
   }
   \addlyrics {
     Pojď -- me, klaň -- me se Je -- ží -- ši Kris -- tu;
@@ -149,7 +149,7 @@
     differentia = "c"
     psalmus = ""
     id = "invit"
-    fial = "mezidobi_kristakrale.ly#invit?zacatek=12"
+    fial = "mezidobi_kristakrale.ly#invit?zacatek=19"
     piece = \markup {\sestavTitulekBezZalmu}
   }
 }

@@ -41,7 +41,7 @@
     \choralniRezim
     g4 a c( b) c( d) d \barMin
     d c d( e) e d d \barMaior
-    e e d e d c b c a( g) g \barMin
+    d d e e d c b c a( g) g \barMin
     a a g f g( a) g g \barFinalis
   }
   \addlyrics {
@@ -150,7 +150,7 @@
 \score {
   \relative c'' {
     \choralniRezim
-    c4( d) d \barMin f d d g f e d d \barMaior
+    c4( d) d \barMin d d c d e e d d \barMaior
     c d c b( g a4.) g \barFinalis
   }
   \addlyrics {
@@ -162,7 +162,6 @@
     modus = "VII"
     differentia = "c"
     psalmus = ""
-    placet = "spíš lépe - zejm. ten kvartový skok nad recitandu pryč"
     id = "invit"
     piece = \markup {\sestavTitulekBezZalmu}
   }
@@ -266,6 +265,7 @@
   \header {
     quid = "1. resp."
     modus = "I"
+    placet = "místy nápěv od textu jaksi foneticky odstává, půjde vylepšit"
     id = "mc-resp1"
     piece = \markup {\sestavTitulekResp}
   }
@@ -285,7 +285,7 @@
     % V
     \neviditelna a
     a4 a a g( f d e) e( d) \barMin f g a a c b a( b) a \barMaior
-    a a a g a g g f g f g a \barMax
+    a g f g a g g \barMin f g f g a \barMax
     % R
     \neviditelna a
     g f g g( a) g g( f d) \barMin f g a g( f) f \barFinalis
@@ -410,13 +410,13 @@
     % R
     \neviditelna f
     f4 f f f g f g g( a) a( g) \barMax
-    g g a g f g( f) d d \barMin f g g f f \barFinalis
+    g f g g( a) g \barMin g f d f g g f f \barFinalis
     % V
     \neviditelna a
     a4 a g f g( a) a( g) \barMax
     % R
     \neviditelna a
-    g g a g f g( f) d d \barMin f g g f f \barFinalis
+    g f g g( a) g \barMin g f d f g g f f \barFinalis
     % Slava
     \respVIdoxologie \barFinalis
   }
@@ -506,6 +506,7 @@
     modus = "VIII"
     differentia = "G"
     psalmus = ""
+    fial = "paraliturgicke/velikonoce_pruvod.ly#vidiaquam?cast=1&ignoruj=opakovani"
     id = "sexta"
     piece = \markup {\sestavTitulekBezZalmu}
   }
@@ -539,11 +540,11 @@
 \score {
   \relative c'' {
     \choralniRezim
-    g4 g g( a) a \barMin
+    g4 a a( c) c \barMin
     c c c b a g( a) g \barMaior
     c c( d c a) a \barMin
-    c c c a g
-    f a a( g) g \barFinalis
+    c c c b g
+    a g f( g) g \barFinalis
   }
   \addlyrics {
     Bu -- de se -- dět na Da -- vi -- do -- vě trů -- nu
@@ -597,6 +598,7 @@
     modus = "VI"
     differentia = "F"
     psalmus = "Zj 19"
+    placet = "nepříliš elegantní, půjde lépe"
     id = "2ne-a3"
     piece = \markup {\sestavTitulek}
   }
