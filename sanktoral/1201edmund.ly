@@ -39,7 +39,7 @@
 \score {
   \relative c' {
     \choralniRezim
-    e4 e d( e) d \barMin c d e f e f d( e) e \barMaior
+    e4 e \bar "" d( e) d \barMin c d e f e f d( e) e \barMaior
     e a a a g a b( a) a \barMaior
     a a g a e \barMin f g f e d e e \barMaior
     f g a g( a g) \barMin f g g e e \barFinalis
@@ -55,7 +55,7 @@
     modus = "IV"
     differentia = "E"
     psalmus = ""
-    fial = "commune/commune_jedenmucednik.ly#1ne-amag1?zacatek=2&konec=47"
+    fial = "commune/commune_jedenmucednik.ly#1ne-amag1?cast=1,2,3-8"
     id = "amag"
     piece = \markup {\sestavTitulekBezZalmu}
   }
