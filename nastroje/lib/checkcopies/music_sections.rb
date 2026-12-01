@@ -1,5 +1,10 @@
 class MusicSections
-  SECTION_BOUNDARY_RE = /\s*\\bar\w+\s*/
+  # the regexp is repetitive because groups, if used,
+  # get included in String#split results
+  SECTION_BOUNDARY_RE = /
+     \s*\\bar\w+\s*
+    |\s*\\bar\s+".*?"\s*
+  /x
 
   def initialize(music_str)
     @music = music_str
@@ -22,6 +27,8 @@ class MusicSections
 
     @section_ends[section] = @music.size - 1
   end
+
+  attr_reader :sections
 
   # returns section of the music specified by (1-based) index
   # or list ("1,2,3") or range ("1-3") of such indices

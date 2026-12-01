@@ -1,10 +1,26 @@
 require_relative '../../lib/checkcopies/music_sections'
 
 describe MusicSections do
-  let(:subject) { described_class.new music }
-  let(:music) { 'a a \barMin b b \barMaior c c \barMax d d' }
+  describe '#sections' do
+    [
+      ['', []], # TODO this special case is not expected
+      [' ', [' ']],
+      ['a b c', ['a b c']],
+      ['a \barMin b', ['a', 'b']],
+      ['a \barMin  ', ['a']],
+      ['a \barMin b \barMaior c \barMax d \barFinalis e', ['a', 'b', 'c', 'd', 'e']],
+      ['a \bar "" b \bar "|" c \bar "||" d \bar "|." e', ['a', 'b', 'c', 'd', 'e']],
+    ].each do |given, expected|
+      it given do
+        expect(described_class.new(given).sections).to eq expected
+      end
+    end
+  end
 
   describe '#[]' do
+    let(:subject) { described_class.new music }
+    let(:music) { 'a a \barMin b b \barMaior c c \barMax d d' }
+
     [
       # numeric index
       [1, 'a a'],
