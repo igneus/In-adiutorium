@@ -60,7 +60,7 @@
     d4 d d e f f \barMin
     f f f g f e e( f) d c d d \barMaior
     d( c d) a \barMin
-    c d e f d d \barMaior % tady je melodii vynuceny presun prizvuku z _po_rodis na _a_
+    d c e f d d \barMaior
     e f d( c) d \barFinalis
   }
   \addlyrics {
@@ -74,10 +74,6 @@
     modus = "II"
     differentia = "D"
     psalmus = "Magnificat"
-    placet = "skok a-c na _a porodíš_ nedokážu zazpívat bez toho,
-    že bych si jako mezikrok zazpíval d -
-    je to čistě jen moje pěvecké neumětelství, nebo je to nezpěvný
-    skok a bylo by lepší se ho zbavit?"
     id = "imag2"
     piece = \markup {\sestavTitulekBezZalmu}
   }
