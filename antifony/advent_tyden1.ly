@@ -300,8 +300,8 @@
   \relative c'' {
     \choralniRezim
     c4 c a c d( c b a) a \barMin g g g g( a) g \barMaior
-    f g a b c a a \barMin c( d c b) a( g) g \barMaior
-    f g( a) g g \barFinalis
+    f g a b c a a \barMin c b a( b g) \barMin
+    a g f( g) g \barFinalis
   }
   \addlyrics {
     Ra -- duj se a já -- sej, si -- ón -- ská dce -- ro,
