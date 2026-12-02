@@ -32,6 +32,7 @@
     modus = "VIII"
     differentia = "G"
     psalmus = "Žalm 63"
+    placet = "nic moc"
     id = "rch-a1"
     piece = \markup {\sestavTitulek}
   }
@@ -62,8 +63,8 @@
 \score {
   \relative c' {
     \choralniRezim
-    c4 d d( f) f \barMin f g f f e( f) d( c) c \barMaior
-    d f e d c( d) c \barMin d e f d c d d \barFinalis
+    c4 d d( f) f \barMin f g f e d( e) d d( c) \barMaior
+    d f e f d( c) c \barMin d e f d c d d \barFinalis
   }
   \addlyrics {
     On -- dřej po -- znal, že Je -- žíš je Me -- si -- áš,

@@ -1045,6 +1045,26 @@
 \score {
   \relative c'' {
     \choralniRezim
+    a4 a g f \mark\sipka a( f g4.) g4 \barMaior
+    g4 f g a g f g( f) f \barFinalis
+  }
+  \addlyrics {
+    Ne -- cha -- li své sí -- tě
+    a ná -- sle -- do -- va -- li Pá -- na.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "ne3b-ne2-mag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
     g4 a c c c( d) d \barMin
     d c( d) c b a g b( c a4.) a \barFinalis
   }

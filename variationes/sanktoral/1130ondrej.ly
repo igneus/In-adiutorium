@@ -396,7 +396,7 @@
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4 d d( f) f \barMin f g f f e( f) d( c) c \barMaior
     d \mark\sipka f e d c( d) c \barMin d e f d c d d \barFinalis
@@ -420,6 +420,67 @@
     \choralniRezim
     c4 d d( f) f \barMin f g f f e( f) d( c) c \barMaior
     d \mark\sipka f f f c( d) c \barMin d e f d c d d \barFinalis
+  }
+  \addlyrics {
+    On -- dřej po -- znal, že Je -- žíš je Me -- si -- áš,
+    a při -- ve -- dl k_ně -- mu své -- ho brat -- ra Ši -- mo -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "II"
+    differentia = "D"
+    psalmus = "Žalm 149"
+    id = "rch-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c4 d d( f) f \barMin f g f \mark\sipka e d( e) d d( c) \barMaior
+    d f \mark\sipka e f f( g) g \barMin f d e( f) d c d d \barFinalis
+  }
+  \addlyrics {
+    On -- dřej po -- znal, že Je -- žíš je Me -- si -- áš,
+    a při -- ve -- dl k_ně -- mu své -- ho brat -- ra Ši -- mo -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "II"
+    differentia = "D"
+    psalmus = "Žalm 149"
+    id = "rch-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c4 d d( f) f \barMin f g f e d( e) d d( c) \barMaior
+    d f e f \mark\sipka d( c) c \barMin d c d( f) e c d d \barFinalis
+  }
+  \addlyrics {
+    On -- dřej po -- znal, že Je -- žíš je Me -- si -- áš,
+    a při -- ve -- dl k_ně -- mu své -- ho brat -- ra Ši -- mo -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "II"
+    differentia = "D"
+    psalmus = "Žalm 149"
+    id = "rch-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    c4 d d( f) f \barMin f g f e d( e) d d( c) \barMaior
+    d f e f d( c) c \barMin \mark\sipka d e f d c d d \barFinalis
   }
   \addlyrics {
     On -- dřej po -- znal, že Je -- žíš je Me -- si -- áš,
@@ -1243,8 +1304,100 @@
 \score {
   \relative c'' {
     \choralniRezim
-    g4 a c d d \barMin e d c d( e d) d \barMaior
-    d d d c a c b g a a( g) g \barMaior
+    g4 a c d d \barMin d e c c( d) d \barMaior
+    d e d c( d) c \barMin b c a g a( g) g \barMaior
+    f \mark\sipka a( c) c \barMin c c c b a g( a) g g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tův slu -- žeb -- ník, a -- po -- štol On -- dřej,
+    byl rod -- ným brat -- rem a -- po -- što -- la Pet -- ra
+    a o -- ba pod -- stou -- pi -- li smrt na kří -- ži.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c d d \barMin d e c c( d) d \barMaior
+    d e d c( d) c \barMin b c a g a( g) g \barMaior
+    \mark\sipka a c b a b g g \barMin f g( a) g g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tův slu -- žeb -- ník, a -- po -- štol On -- dřej,
+    byl rod -- ným brat -- rem a -- po -- što -- la Pet -- ra
+    a o -- ba pod -- stou -- pi -- li smrt na kří -- ži.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\markup\justify{
+  (Episema tady samozřejmě neznamená, že se má zazpívat smrrrt,
+  ale že se slovo má zazpívat s určitým důrazem, příp. poněkud odsazené)
+}
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c d d \barMin d e c c( d) d \barMaior
+    d e d c( d) c \barMin b c a g a( g) g \barMaior
+    a c b a b g g \barMin \mark\sipka a-- g( f a) a( g) g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tův slu -- žeb -- ník, a -- po -- štol On -- dřej,
+    byl rod -- ným brat -- rem a -- po -- što -- la Pet -- ra
+    a o -- ba pod -- stou -- pi -- li smrt na kří -- ži.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c d d \barMin \mark\sipka d c e d d \barMaior
+    d e d c( d) c \barMin b c a g a( g) g \barMaior
+    f g( a) a \barMin c c c b a g( a) g g \barFinalis
+  }
+  \addlyrics {
+    Kris -- tův slu -- žeb -- ník, a -- po -- štol On -- dřej,
+    byl rod -- ným brat -- rem a -- po -- što -- la Pet -- ra
+    a o -- ba pod -- stou -- pi -- li smrt na kří -- ži.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "ne-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c d d \barMin \mark\sipka e d c d( e d) d \barMaior
+    \mark\sipka d d d c a c b g a a( g) g \barMaior
     f g( a) a \barMin c c c b a g( a) g g \barFinalis
   }
   \addlyrics {
