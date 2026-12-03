@@ -2571,6 +2571,54 @@
   }
 }
 
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c \barMin
+    d c d( e) d d \barMaior
+    \mark\sipka d e d c( d) c \barMin
+    c c c b a g( a g) g \barFinalis
+  }
+  \addlyrics {
+    Ze Si -- ó -- nu
+    vy -- jde na -- u -- ka,
+    z_Je -- ru -- za -- lé -- ma
+    Hos -- po -- di -- no -- vo slo -- vo.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "st-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c \barMin
+    d c d( e) d d \barMaior
+    d e d c( d) c \barMin
+    \mark\sipka c b a g a g g \barFinalis
+  }
+  \addlyrics {
+    Ze Si -- ó -- nu
+    vy -- jde na -- u -- ka,
+    z_Je -- ru -- za -- lé -- ma
+    Hos -- po -- di -- no -- vo slo -- vo.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "st-amag"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
 \pageBreak
 
 \markup {\nadpisDen {Čtvrtek 1. týdne}}

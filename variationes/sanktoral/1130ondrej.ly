@@ -215,6 +215,72 @@
 }
 
 \score {
+  \relative c'' {
+    \choralniRezim
+    c4( d) d( c) \barMin c c b c a g( a) g \barMaior
+    g a f a c b \barMin
+    c c a g f g a g g \barFinalis
+  }
+  \addlyrics {
+    On -- dřej, bra -- tr Ši -- mo -- na Pet -- ra,
+    byl me -- zi prv -- ní -- mi,
+    kte -- ří ná -- sle -- do -- va -- li Pá -- na.
+  }
+  \header {
+    quid = "1. ant."
+    modus = "VIII"
+    differentia = "c"
+    psalmus = "Žalm 63"
+    id = "rch-a1"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4( a) a \barMin c b a b g g( a) a \barMaior
+    a g f a c b \barMin
+    c c d b c a g g( a) a \barFinalis
+  }
+  \addlyrics {
+    On -- dřej, bra -- tr Ši -- mo -- na Pet -- ra,
+    byl me -- zi prv -- ní -- mi,
+    kte -- ří ná -- sle -- do -- va -- li Pá -- na.
+  }
+  \header {
+    quid = "1. ant."
+    modus = "II"
+    differentia = "A"
+    psalmus = "Žalm 63"
+    id = "rch-a1"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4( a) a \barMin c b a b g g( a) a \barMaior
+    a \mark\sipka b a g a g \barMin
+    f g a c b a g g( a) a \barFinalis
+  }
+  \addlyrics {
+    On -- dřej, bra -- tr Ši -- mo -- na Pet -- ra,
+    byl me -- zi prv -- ní -- mi,
+    kte -- ří ná -- sle -- do -- va -- li Pá -- na.
+  }
+  \header {
+    quid = "1. ant."
+    modus = "II"
+    differentia = "A"
+    psalmus = "Žalm 63"
+    id = "rch-a1"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
   \relative c' {
     \choralniRezim
     f4( g) g \barMin f g g a f f( g) g \barMaior
@@ -313,6 +379,28 @@
     g4 g g d' d d c e d \barMin
     c d c b a g \mark\sipka a( g) \barMaior
     f g( a) g f g g \barFinalis
+  }
+  \addlyrics {
+    On -- dřej o -- bě -- to -- val svůj ži -- vot
+    pro ne -- bes -- ké krá -- lov -- ství,
+    a Pán ho mi -- lo -- val.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VII"
+    differentia = "a"
+    psalmus = "Dan 3-III"
+    id = "rch-a2"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 g g d' d d c e d \barMin
+    \mark\sipka e f e d c d d( c) \barMaior
+    a b( c) a g( a) g g \barFinalis
   }
   \addlyrics {
     On -- dřej o -- bě -- to -- val svůj ži -- vot
