@@ -280,3 +280,10 @@ desc 'List all covered sanctorale celebrations in calendrical order'
 task :calendar do
   ruby 'nastroje/calendar.rb'
 end
+
+desc 'Check sanctorale coverage'
+task :calendar_diff do
+  require 'calendarium-romanum/cr'
+  data_file = CR::Data::CZECH.path
+  sh "bash -c 'meld #{data_file} <(rake calendar)'"
+end
