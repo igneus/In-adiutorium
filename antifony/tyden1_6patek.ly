@@ -250,6 +250,7 @@
     differentia = "G"
     quid = "2. ant."
     psalmus = "Žalm 46"
+    placet = "2 melisma na _S námi_ působí dnes už dost extravagantně"
     id = "ne-ant2"
     piece = \markup {\sestavTitulek}
   }
