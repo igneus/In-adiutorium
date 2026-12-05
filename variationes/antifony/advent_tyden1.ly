@@ -3015,6 +3015,32 @@
   }
 }
 
+\score {
+  \relative c'' {
+    \choralniRezim
+    a4 c( d) d \barMin
+    d c d e d d \barMaior
+    d e( f) d( c) d( c) \barMin d d c b a( b g) \barMin
+    a a g f g( a) a( g) g \barMaior
+    f g( a) g g \barFinalis
+  }
+  \addlyrics {
+    Syn Bo -- ží
+    se sta -- ne člo -- vě -- kem
+    a za -- sed -- ne na krá -- lov -- ský trůn
+    své -- ho před -- ka Da -- vi -- da.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "VII"
+    differentia = "a"
+    psalmus = ""
+    id = "pa-aben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
 \pageBreak
 
 \score {
