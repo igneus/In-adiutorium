@@ -1,10 +1,7 @@
 class MusicSections
-  # the regexp is repetitive because groups, if used,
+  # non-capturing group is used because captured groups
   # get included in String#split results
-  SECTION_BOUNDARY_RE = /
-     \s*\\bar\w+\s*
-    |\s*\\bar\s+".*?"\s*
-  /x
+  SECTION_BOUNDARY_RE = /\s*\\bar(?:\w+|\s+".*?")\s*/
 
   def initialize(music_str)
     @music = music_str
