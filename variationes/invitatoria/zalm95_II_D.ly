@@ -61,6 +61,20 @@ strofa = { \bar "||" \break }
 }
 
 \markup\justify{
+  Snad odjakživa zpívám takhle:
+}
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    f g f g \mark\sipka g4.( f) e4 d e f e d \barMaior
+  }
+  \addlyrics {
+    a ve -- li -- ký král na -- de vše -- mi Bo -- hy.
+  }
+}
+
+\markup\justify{
   (Možná už řadu let jsem zvyklý na tuhle divisio vůbec nebrát zřetel.)
 }
 \score {

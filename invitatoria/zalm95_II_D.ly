@@ -16,7 +16,7 @@ zalmXCVtonusIID = \score {
 
     % Nebot veliky
     d4 c d f f f g g f f \barMaior
-    f g f g g( f) e d e f e d \barMaior
+    f g f g g4.( f) e4 d e f e d \barMaior
     d c d f f f f g g f \barMin
     f f f e d e f e d \barMaior
     d f f g f f e d e( f) e d \barMin
