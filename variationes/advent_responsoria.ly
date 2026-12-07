@@ -370,6 +370,42 @@
     % R
     \neviditelna g
     g4( c) a( g) g4.( a) g4 f e e \barMin
+    e d( g) f g a a4. \barMax
+    b4 c d4. c4( d) c( b a g) g \barFinalis
+    % V
+    \neviditelna b
+    c4 b c a(b c) b \barMin
+    a g( a) f g( a) a \barMax
+    % R
+    \neviditelna b
+    b4 c d4. c4( d) c( b a g) g \barFinalis
+    % Slava
+    c4 c d c b a( b c) b \barMin
+    a b g \mark\sipka g( a) a a \barFinalis
+  }
+  \addlyrics {
+    \Response U -- kaž nám, Hos -- po -- di -- ne, své mi -- lo -- sr -- den -- ství_*
+    a dej nám svou spá -- su.
+    \Verse Ob -- nov nás, Bo -- že, náš spa -- si -- te -- li,_*
+    \Response a dej nám svou spá -- su.
+    \textRespDoxologie
+  }
+  \header {
+    quid = "resp."
+    modus = "VIII"
+    titulus = "neděle - nešpory"
+    piece = \markup\sestavTitulekRespII
+    id = "ne-ne"
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+
+    % R
+    \neviditelna g
+    g4( c) a( g) g4.( a) g4 f e e \barMin
     e d( g) f g a \mark\sipka a \barMax
     b4 c d4. c4( d) c( b a g) g \barFinalis
     % V
@@ -544,6 +580,42 @@
   }
 }
 
+\score {
+  \relative c'' {
+    \choralniRezim
+
+    % R
+    \neviditelna g
+    g4( c) a( g) g4.( a) g4 f e e \barMin
+    \mark\sipka d-- f g g a a \barMax
+    b4 c d4. c4( d) c( b a g) g \barFinalis
+    % V
+    \neviditelna b
+    c4 b c a(b c) b \barMin
+    a g( a) f g( a) a \barMax
+    % R
+    \neviditelna b
+    b4 c d4. c4( d) c( b a g) g \barFinalis
+    % Slava
+    c4 c d c b a( b c) b \barMin
+    a g a f( g) g( a) a \barFinalis
+  }
+  \addlyrics {
+    \Response U -- kaž nám, Hos -- po -- di -- ne, své mi -- lo -- sr -- den -- ství_*
+    a dej nám svou spá -- su.
+    \Verse Ob -- nov nás, Bo -- že, náš spa -- si -- te -- li,_*
+    \Response a dej nám svou spá -- su.
+    \textRespDoxologie
+  }
+  \header {
+    quid = "resp."
+    modus = "VIII"
+    titulus = "neděle - nešpory"
+    piece = \markup\sestavTitulekRespII
+    id = "ne-ne"
+  }
+}
+
 \markup\nadpisSkupiny "tradiční nápěv"
 
 \score {
@@ -559,6 +631,37 @@
     c4 d( f) f f f f f d e( f) g \barMax
     % R
     g e( f) d f f e \barFinalis
+    % Slava
+    \respIVdoxologie \barFinalis
+  }
+  \addlyrics {
+    \Response U -- kaž nám, Hos -- po -- di -- ne, své mi -- lo -- sr -- den -- ství_*
+    a dej nám svou spá -- su.
+    \Verse Ob -- nov nás, Bo -- že, náš spa -- si -- te -- li,_*
+    a dej nám svou spá -- su.
+    \textRespDoxologie
+  }
+  \header {
+    quid = "resp."
+    modus = "IV"
+    id = "ne-rch"
+    piece = \markup {\sestavTitulekResp}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+
+    % R
+    \neviditelna f
+    f f f f f f f f f d e f g \barMax
+    \mark\sipka e f d f f e \barFinalis
+    % V
+    \neviditelna e
+    c4 \mark\sipka d d( f) \barMin f f f f d e( f) g \barMax
+    % R
+    \mark\sipka e f d f f e \barFinalis
     % Slava
     \respIVdoxologie \barFinalis
   }

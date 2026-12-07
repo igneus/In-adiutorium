@@ -461,6 +461,19 @@
 
 \pageBreak
 
+\markup\justify{
+  Liturgia horarum:
+  \italic{
+    Fuit Ioánnes
+    \bold{in desérto, baptízans et}
+    prǽdicans baptísmum pæniténtiæ in remissiónem peccatórum.
+  }
+}
+\markup\justify{
+  \fial-link "vanoce_zjevenipane.ly#krtu-1ne-a1"
+  je v latině identický text, v DMC nekonkordantní překlad.
+}
+
 \score {
   \relative c'' {
     \zvyraznovacSedy
@@ -719,6 +732,26 @@
   \header {
     quid = "ant. k Benedictus"
     modus = "I"
+    differentia = "D"
+    psalmus = "Benedictus"
+    id = "iiben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c4 d( f) f \barMin f f g f e d \barMaior
+    f f f f e d c f d d \barFinalis
+  }
+  \addlyrics {
+    Jan Křti -- tel hlá -- sal křest po -- ká -- ní,
+    a -- by by -- ly od -- puš -- tě -- ny hří -- chy.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "II"
     differentia = "D"
     psalmus = "Benedictus"
     id = "iiben"

@@ -266,6 +266,17 @@ modIalal = \relative c' { \neviditelna f f4 g g( a) a \barMin g f e( f d c) d \b
 \score {
   \relative c' {
     \choralniRezim
+    \neviditelna d
+    c4 d d( a') \mark\sipka g( a) \barMaior
+  }
+  \addlyrics {
+    \Verse A -- le -- lu -- ja.
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
     \neviditelna f f4 g g( a) a \barMin g f \mark\sipka e( f d) d \barFinalis
   }
   \addlyrics {
