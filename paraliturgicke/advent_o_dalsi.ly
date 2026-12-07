@@ -140,7 +140,7 @@
     c d f e c e d \barFinalis
   }
   \addlyrics {
-    Ó pa -- ní svě -- ta,
+    Ó Pa -- ní svě -- ta,
     tys vze -- šla z_krá -- lov -- ské -- ho ro -- du;
     z_tvé -- ho lů -- na již Kris -- tus vy -- chá -- zí
     ja -- ko že -- nich ze své kom -- na -- ty;
@@ -174,7 +174,7 @@
     c f f d e( d) c( d) d( c a) \barMin c( d) f e c e d \barFinalis
   }
   \addlyrics {
-    Ó pan -- no pa -- nen,
+    Ó Pan -- no pa -- nen,
     jak se to sta -- ne?
     Ne -- boť a -- ni dří -- ve ti ne -- by -- lo po -- dob -- né,
     a -- ni dru -- há ne -- bu -- de.
