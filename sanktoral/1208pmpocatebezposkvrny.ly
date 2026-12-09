@@ -240,7 +240,7 @@
     modus = "I"
     differentia = "D"
     psalmus = "Žalm 87"
-    fial = "commune/commune_maria.ly#mc-a3?zacatek"
+    fial = "commune/commune_maria.ly#mc-a3?zacatek=9"
     id = "mc-a3"
     piece = \markup {\sestavTitulek}
   }
