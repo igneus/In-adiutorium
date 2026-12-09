@@ -110,6 +110,7 @@
 
 \score {
   \relative c'' {
+    \zvyraznovacModry
     \choralniRezim
     \key f \major
     g4 g g g a( bes) bes( a) a f g g( a) a \barMaior
@@ -138,7 +139,7 @@
 }
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     \key f \major
     g4 g g g a( bes) \mark\sipka a a \barMin f g g( a) a \barMaior
@@ -153,6 +154,10 @@
     modus = "I"
     differentia = "g"
     psalmus = "Žalm 147-II"
+    placet = "Zdrojová antifona je sice opravdu pěknější po stránce
+    rytmu, ale před tímto pokusem o vylepšení nakonec preferuji
+    doslovnější kopii. Na původní melodii _oblékl_ pro mě antifona stojí,
+    začátek natažený až na hranu své elasticity je proti tomu nepodstatný."
     id = "1ne-a2"
     fons = "zaltar, st 4.t., r.ch., a.2; zacatek upraven"
     fial = "fial://antifony/tyden4_4streda.ly#rch-ant2?konec=20"
@@ -883,6 +888,29 @@
     c4 d d( a') a a bes a g f g g( a) a \barMin
     c c b( a) g( a) a \barMaior
     a g f g( d) d d e( d) c( d) d \barFinalis
+  }
+  \addlyrics {
+    Slav -- né vě -- ci se o to -- bě vy -- pra -- vu -- jí,
+    Pan -- no Ma -- ri -- a;
+    cír -- kev tě chvá -- lí a ve -- le -- bí.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "I"
+    differentia = "D"
+    psalmus = "Žalm 87"
+    fial = "commune/commune_maria.ly#mc-a3?delsi_text"
+    id = "mc-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c4 d d( a') a a bes a g f g g( a) a \barMin
+    c c b( a) g( a) a \barMaior
+    a g f \mark\sipka g-- d d e( d) c( d) d \barFinalis
   }
   \addlyrics {
     Slav -- né vě -- ci se o to -- bě vy -- pra -- vu -- jí,

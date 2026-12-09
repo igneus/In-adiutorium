@@ -39,7 +39,7 @@
   \relative c'' {
     \choralniRezim
     \key f \major
-    g4 g g g a( bes) a a \barMin f g g( a) a \barMaior
+    g4 g g g a( bes) bes( a) a f g g( a) a \barMaior
     a bes( a) g( a) g \barMin f g a f e d d \barFinalis
   }
   \addlyrics {
@@ -53,7 +53,7 @@
     psalmus = "Žalm 147-II"
     id = "1ne-a2"
     fons = "zaltar, st 4.t., r.ch., a.2; zacatek upraven"
-    fial = "fial://antifony/tyden4_4streda.ly#rch-ant2?konec=20"
+    fial = "fial://antifony/tyden4_4streda.ly#rch-ant2?konec=26"
     piece = \markup {\sestavTitulek}
   }
 }
