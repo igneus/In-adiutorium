@@ -49,3 +49,4 @@
 \include "zeleny/vanoce.ly"
 
 \include "zeleny/zaltar_tyden1.ly"
+\include "zeleny/uprostred_dne.ly"
