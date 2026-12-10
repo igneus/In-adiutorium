@@ -482,6 +482,26 @@
   \score {
     \relative c' {
       \choralniRezim
+      f4 f g( f a g) g \barMaior
+      a( g f g) g( f) \barMin g a f f \barFinalis
+    }
+    \addlyrics {
+      Pán je blíz -- ko,
+      pojď -- me, kla -- něj -- me se!
+    }
+    \header {
+      quid = "ant."
+      modus = "VI"
+      differentia = "F"
+      psalmus = ""
+      id = "spol-invit3"
+      piece = \markup {\sestavTitulekBezZalmu}
+    }
+  }
+
+  \score {
+    \relative c' {
+      \choralniRezim
       f4 f \mark\sipka g( a g4.) g \barMaior
       f4 d f g g f \barFinalis
     }
@@ -1316,6 +1336,30 @@
       d e f g e \barMin
       f( d) c( d) d \barMaior
       \mark\sipka d d c d d f e f d d \barFinalis
+    }
+    \addlyrics {
+      Buď zdrá -- va, mi -- lo -- sti -- pl -- ná!
+      Pán s_te bou!
+      Po -- že -- hna -- ná jsi me -- zi že -- na -- mi!
+    }
+    \header {
+      quid = "ant. v poledne"
+      modus = "II"
+      differentia = "D"
+      psalmus = ""
+      id = "spol-sexta"
+      piece = \markup {\sestavTitulekBezZalmu}
+    }
+  }
+
+\score {
+    \relative c' {
+      \choralniRezim
+
+      d4 f( d) d
+      d \mark\sipka c d f e \barMin
+      d c( d) d \barMaior
+      d d c d d f e c d d \barFinalis
     }
     \addlyrics {
       Buď zdrá -- va, mi -- lo -- sti -- pl -- ná!
