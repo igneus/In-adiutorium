@@ -971,6 +971,38 @@
 
     % R
     \neviditelna d
+    d4 d d d \mark\sipka f e f f( g) g \barMax
+    a( g) f g( f) e( f) d \barFinalis
+    % V
+    \neviditelna f
+    f4( g) f d f( g) g \barMin g f g g a( g) f( g) g \barMax
+    % R
+    \neviditelna g
+    a( g) f g( f) e( f) d \barFinalis
+    % Slava
+    f4 f f( g) f d f( g) g \barMin g f g a( f) g g \barFinalis
+  }
+  \addlyrics {
+    \Response Hos -- po -- di -- ne, Bo -- že zá -- stu -- pů,_*
+    přijď a ob -- nov nás.
+    \Verse Roz -- jas -- ni svou tvář, a bu -- de -- me spa -- se -- ni;_*
+    \Response přijď a ob -- nov nás.
+    \textRespDoxologie
+  }
+  \header {
+    quid = "resp."
+    modus = "II"
+    piece = "ferie - nešpory (II)"
+    id = "fe-ne"
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+
+    % R
+    \neviditelna d
     d4 d d \mark\sipka c d( f) f g( f) g( a) a \barMax
     a( g) f g( f) e( f) d \barFinalis
     % V
@@ -1307,6 +1339,37 @@
     c d( f) f e( f) f \barMin f f f d e f g \barFinalis
     % R
     g( e) f d( f) f e \barFinalis
+    % Slava
+    \respIVdoxologie \barFinalis
+  }
+  \addlyrics {
+    \Response Hos -- po -- di -- ne, Bo -- že zá -- stu -- pů,_*
+    přijď a ob -- nov nás.
+    \Verse Roz -- jas -- ni svou tvář, a bu -- de -- me spa -- se -- ni;_*
+    přijď a ob -- nov nás.
+    \textRespDoxologie
+  }
+  \header {
+    quid = "resp."
+    modus = "IV"
+    id = "ne-rch"
+    piece = \markup {\sestavTitulekResp}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+
+    % R
+    \neviditelna f
+    f4 f f f f d e f g \barMax
+    \mark\sipka g e f d( f) f( e) \barFinalis
+    % V
+    \neviditelna f
+    c d( f) f \mark\sipka f f \barMin f f f d e f g \barFinalis
+    % R
+    \mark\sipka g e f d( f) f( e) \barFinalis
     % Slava
     \respIVdoxologie \barFinalis
   }
