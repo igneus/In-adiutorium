@@ -11,9 +11,7 @@ class MusicSheetFinder
   # to corresponding pdf files
   COMMUNIA =
     begin
-      commune_path = lambda do |category|
-        "commune/commune_#{category}.pdf"
-      end
+      commune_path = lambda {|category| "commune/commune_#{category}.pdf" }
       r = [
         # explicit mapping is necessary only where the Scheme keyword
         # doesn't match the file name segment
