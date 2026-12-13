@@ -2258,7 +2258,7 @@
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     e4 e e e( a) a g g( a) g f e \barMin
     d f f e e \barMaior
@@ -2307,6 +2307,31 @@
 
 \score {
   \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    e4 e e e( a) a g g( a) g f e \barMin
+    d f f e e \barMaior
+    e d( c d) e( f) f( e) \barMin
+    f g a \mark\sipka g f( e) d( e) e \barFinalis
+  }
+  \addlyrics {
+    Hos -- po -- din po -- zved -- ne svou ko -- rou -- hev
+    ne -- zi ná -- ro -- dy
+    a shro -- máž -- dí
+    roz -- ptý -- le -- ný Iz -- ra -- el.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "IV"
+    differentia = "E"
+    psalmus = ""
+    id = "so-aben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
     \choralniRezim
     \mark\sipka e4 d e g( a) g f g( a) g f e \barMin
     d f f e e \barMaior
@@ -2336,6 +2361,28 @@
     c a g a a \barMaior
     f g f f( d) \barMin
     f f e d c d d \barFinalis
+  }
+  \addlyrics {
+    Hos -- po -- din po -- zved -- ne svou ko -- rou -- hev
+    ne -- zi ná -- ro -- dy
+    a shro -- máž -- dí
+    roz -- ptý -- le -- ný Iz -- ra -- el.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "I"
+    differentia = "D"
+    psalmus = ""
+    id = "so-aben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    e4 c d d( a' bes) a a a a( c) a g( a) \barMin
+    a b( c) a g g \barMaior
   }
   \addlyrics {
     Hos -- po -- din po -- zved -- ne svou ko -- rou -- hev
