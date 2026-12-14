@@ -10,7 +10,7 @@
     \choralniRezim
     a4 b c d d \barMin
     e d c f e d c d d \barMaior
-    d( c d) c( b a) a \barMin f g a b( c a) g( a) a \barMaior
+    d( c d) c( b a4.) a \barMin f4 g a b( c a) g( a) a \barMaior
     g a b a \barFinalis
   }
   \addlyrics {
@@ -33,8 +33,8 @@
   \relative c'' {
     \choralniRezim
     d4 d d( a) a b g a \barMaior
-    g g a a a c d c d d \barMaior
-    d d( e d c4.) a \barMin a4 g a c b g( a) a \barFinalis
+    a g a a a c d c d d \barMaior
+    d d( e d c4.) a4 \barMin a4 g a c b g( a) a \barFinalis
   }
   \addlyrics {
     Jsem už blíz -- ko, pra -- ví Pán,

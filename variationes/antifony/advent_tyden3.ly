@@ -6,6 +6,7 @@
 
 \score {
   \relative c'' {
+    \zvyraznovacSedy
     \choralniRezim
     a4 b c d d \barMin
     e d c f e d c d d \barMaior
@@ -33,6 +34,7 @@
 }
 \score {
   \relative c'' {
+    \zvyraznovacModry
     \choralniRezim
     a4 b c d d \barMin
     e d c f e d c d d \barMaior
@@ -73,6 +75,30 @@
     quid = "1. ant."
     modus = "VII"
     differentia = "a"
+    psalmus = "Žalm 113"
+    id = "ne-1ne-a1"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    a4 b c d d \barMin
+    e d c f e d c d d \barMaior
+    \mark\sipka c( d) c( b a4.) a \barMin f4 g a b( c a) g( a) a \barMaior
+    g a b a \barFinalis
+  }
+  \addlyrics {
+    Je -- ru -- za -- lé -- me,
+    ra -- duj se ve -- li -- kou ra -- dos -- tí,
+    při -- chá -- zí k_to -- bě tvůj Spa -- si -- tel.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "1. ant."
+    modus = "IV alt"
+    differentia = "A"
     psalmus = "Žalm 113"
     id = "ne-1ne-a1"
     piece = \markup {\sestavTitulek}
@@ -204,7 +230,7 @@
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     d4 d d( a) a b g a \barMaior
     g g a a a c d c d d \barMaior
@@ -227,10 +253,11 @@
 
 \score {
   \relative c'' {
+    \zvyraznovacModry
     \choralniRezim
     d4 d d( a) a b g a \barMaior
     \mark\sipka a g a a a c d c d d \barMaior
-    d d( e d c4.) a \barMin g4 f g c b g( a) a \barFinalis
+    d d( e d c4.) a4 \barMin a4 g a c b g( a) a \barFinalis
   }
   \addlyrics {
     Jsem už blíz -- ko, pra -- ví Pán,
@@ -1443,6 +1470,54 @@
   \header {
     quid = "3. ant."
     modus = "II"
+    differentia = "A"
+    psalmus = "Zj 19"
+    id = "ne-2ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c c b a c( d) d \barMaior
+    d e d \mark\sipka f e d c d \barMin
+    d e d c d d( c) \barMaior
+    a g a c b g( a) a \barFinalis
+  }
+  \addlyrics {
+    Žij -- me spra -- ved -- li -- vě a zbož -- ně
+    a při -- tom o -- če -- ká -- vej -- me
+    v_bla -- že -- né na -- dě -- ji
+    pří -- chod na -- še -- ho Pá -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = "Zj 19"
+    id = "ne-2ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c c b a c( d) d \barMaior
+    d \mark\sipka d c d e e d d \barMin
+    e f e d( e) d d \barMaior
+    c a c b a g( a) a \barFinalis
+  }
+  \addlyrics {
+    Žij -- me spra -- ved -- li -- vě a zbož -- ně
+    a při -- tom o -- če -- ká -- vej -- me
+    v_bla -- že -- né na -- dě -- ji
+    pří -- chod na -- še -- ho Pá -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "IV alt"
     differentia = "A"
     psalmus = "Zj 19"
     id = "ne-2ne-a3"
