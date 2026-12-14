@@ -393,6 +393,31 @@ modIValal = \relative c' { \neviditelna f g4 e f d( c) d f f e \barFinalis \brea
   }
 }
 
+modIVial = \relative c' { \neviditelna e e4 g g( a) a \barMax }
+modIVal = \relative c' { \neviditelna e e g g( a) a \barFinalis }
+modIValal = \relative c'' { \neviditelna a a a a( b) g \barMin a g f( e d e) e \barFinalis \break }
+
+\score {
+  \relative c'' {
+    \choralniRezim
+
+    % Vitezstvi
+    \modIVial
+    a4 a a a a a a a g a b a \barFinalis
+    \modIVal
+    \neviditelna a
+    a4 a a a a a a a a a a b g g( a) a \barFinalis
+    \modIValal
+  }
+  \addlyrics {
+    \kantikumZjXIXtext
+  }
+  \header {
+    modus = "IV"
+    id = "iv"
+  }
+}
+
 modVIIial = \relative c'' { \neviditelna a a4 c( b) c( d) d \barMaior }
 modVIIal = \relative c'' { \neviditelna c c4 c c( d) d \barFinalis }
 modVIIalal = \relative c'' { \neviditelna d e4 d c( d c) b c a g g \barFinalis \break }
