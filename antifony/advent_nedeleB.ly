@@ -161,7 +161,7 @@
     \choralniRezim
     d4 f f f e d e( f) f f \barMin
     g f e c d \barMaior
-    d( e d c) c \barMin
+    d( c d) a \barMin
     d f e d c d d \barFinalis
   }
   \addlyrics {
@@ -175,20 +175,19 @@
     modus = "II"
     differentia = "D"
     psalmus = "Magnificat"
-    placet = "druhá půlka stále není ono"
     id = "iiimag1"
     piece = \markup {\sestavTitulekBezZalmu}
   }
 }
 
 \score {
-  \relative c'' {
+  \relative c' {
     \choralniRezim
-    c4 c( d) d \barMaior
-    d e c( a) \barMin
-    d4 c b a g a g g \barMaior
+    d4 d c
+    f g g( a) \barMin
+    c c c b g b( c) a a \barMaior
 
-    f g a( c) c b( g) a g g \barFinalis
+    a a g f e( f) d c( d) d \barFinalis
   }
   \addlyrics {
     Jan ře -- kl:
@@ -199,8 +198,8 @@
   }
   \header {
     quid = "ant. k Benedictus"
-    modus = "VII"
-    differentia = "c"
+    modus = "I"
+    differentia = "D"
     psalmus = "Benedictus"
     id = "iiiben"
     piece = \markup {\sestavTitulekBezZalmu}

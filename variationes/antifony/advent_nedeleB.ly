@@ -978,7 +978,7 @@
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     d4 f f f e d e( f) f f \barMin
     g f e c d \barMaior
@@ -1074,6 +1074,79 @@
   }
 }
 
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    d4 f f f e d e( f) f f \barMin
+    g f e c d \barMaior
+    \mark\sipka d( c d) a \barMin
+    d f e d c d d \barFinalis
+  }
+  \addlyrics {
+    Byl člo -- věk po -- sla -- ný od Bo -- ha,
+    jme -- no -- val se Jan;
+    při -- šel,
+    a -- by svěd -- čil o svět -- le.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "iiimag1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 f f f e d e( f) f f \barMin
+    g f e c d \barMaior
+    \mark\sipka c( d) d( f) \barMin
+    f f g f e d d \barFinalis
+  }
+  \addlyrics {
+    Byl člo -- věk po -- sla -- ný od Bo -- ha,
+    jme -- no -- val se Jan;
+    při -- šel,
+    a -- by svěd -- čil o svět -- le.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "iiimag1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 f f f e d e( f) \mark\sipka d d \barMin
+    c f e c d \barMaior
+    d( c d) a \barMin
+    d f e d c d d \barFinalis
+  }
+  \addlyrics {
+    Byl člo -- věk po -- sla -- ný od Bo -- ha,
+    jme -- no -- val se Jan;
+    při -- šel,
+    a -- by svěd -- čil o svět -- le.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "iiimag1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
 \pageBreak
 
 \score {
@@ -1136,7 +1209,7 @@
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4 c( d) d \barMaior
     d e c( a) \barMin
@@ -1181,6 +1254,111 @@
     quid = "ant. k Benedictus"
     modus = "VII"
     differentia = "c"
+    psalmus = "Benedictus"
+    id = "iiiben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    a4 c( d) d \barMin
+    e c d \barMaior
+    a d c b a g( a) a( g) g \barMaior
+
+    f g a( c) c b g g( a) a \barFinalis
+  }
+  \addlyrics {
+    Jan ře -- kl:
+    já jsem hlas
+    vo -- la -- jí -- cí -- ho na pouš -- ti:
+
+    vy -- rov -- nej -- te ces -- tu Pá -- nu.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = "Benedictus"
+    id = "iiiben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    a4 c( d) d \barMin
+    \mark\sipka d( e) c d \barMaior
+    a d c b a g( a) a( g) g \barMaior
+
+    f g a( c) c b g g( a) a \barFinalis
+  }
+  \addlyrics {
+    Jan ře -- kl:
+    já jsem hlas
+    vo -- la -- jí -- cí -- ho na pouš -- ti:
+
+    vy -- rov -- nej -- te ces -- tu Pá -- nu.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = "Benedictus"
+    id = "iiiben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    c4 c c
+    d( c) d a \barMin
+    c b a g a a g g \barMaior
+
+    f g a( c) c b g g( a) a \barFinalis
+  }
+  \addlyrics {
+    Jan ře -- kl:
+    já jsem hlas
+    vo -- la -- jí -- cí -- ho na pouš -- ti:
+
+    vy -- rov -- nej -- te ces -- tu Pá -- nu.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "II"
+    differentia = "A"
+    psalmus = "Benedictus"
+    id = "iiiben"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    d4 d c
+    f g g( a) \barMin
+    c c c b g b( c) a a \barMaior
+
+    a a g f e( f) d c( d) d \barFinalis
+  }
+  \addlyrics {
+    Jan ře -- kl:
+    Já jsem hlas
+    vo -- la -- jí -- cí -- ho na pouš -- ti:
+
+    vy -- rov -- nej -- te ces -- tu Pá -- nu.
+  }
+  \header {
+    quid = "ant. k Benedictus"
+    modus = "I"
+    differentia = "D"
     psalmus = "Benedictus"
     id = "iiiben"
     piece = \markup {\sestavTitulekBezZalmu}
