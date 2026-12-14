@@ -505,6 +505,7 @@
     modus = "II"
     differentia = "D"
     psalmus = "Žalm 112"
+    fial = "antifony/advent_nedeleB.ly#iiimag1?cast=2"
     id = "2ne-a2"
     piece = \markup {\sestavTitulek}
   }
