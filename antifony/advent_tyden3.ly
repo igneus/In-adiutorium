@@ -233,7 +233,7 @@
 \score {
   \relative c'' {
     \choralniRezim
-    d4 d c( d) d d( c) d f e( d) \barMaior
+    d4 d d( c) a d( c) d f e( d) \barMaior
     d c( d) c \barMin
     c b a c b g g \barFinalis
   }
@@ -247,7 +247,6 @@
     modus = "VII"
     differentia = "d"
     psalmus = ""
-    placet = "půjde zpěvněji, zvlášť začátek"
     id = "po-aben"
     piece = \markup {\sestavTitulekBezZalmu}
   }
