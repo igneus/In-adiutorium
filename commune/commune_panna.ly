@@ -903,16 +903,16 @@
     \choralniRezim
     a4( c) a a g a a a a( f e) \barMaior
     a \[ a( c b \] \[ c d c) \] b a( g a) g( f) g \barMaior
-    g f g g( a) g g \barMin a b g g( e) \barFinalis
+    a a a a( b) g g \barMin
+    f e d d( e) \barFinalis
 
-    a^\markup\rubrVelikAleluja b c a( g) \barMaior a b g( e) e \barFinalis
+    f4^\markup\rubrVelikAleluja g f( e) e \barFinalis
   }
   \addlyrics {
     Při -- stup, ne -- věs -- to Kris -- to -- va,
     a při -- jmi ko -- ru -- nu,
-    kte -- rou ti od vě -- ků \markup{\Dagger při} -- pra -- vil Pán.
+    kte -- rou ti od vě -- ků při -- pra -- vil Pán.
 
-    \markup{\Dagger při} -- pra -- vil Pán.
     A -- le -- lu -- ja.
   }
   \header {
@@ -920,7 +920,6 @@
     modus = "III"
     differentia = "a"
     psalmus = ""
-    placet = "velikonoční závěr lépe"
     id = "2ne-amag2"
     piece = \markup {\sestavTitulekBezZalmu}
   }

@@ -968,6 +968,102 @@
 \score {
   \relative c' {
     \choralniRezim
+    f4 f g f g g( a) a \barMaior
+    g f g a g f( g f) f \barFinalis
+
+    g^\markup\rubrVelikAleluja a g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Kris -- tu;
+    on je Pán a Král pa -- nen.
+
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "invit1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 f g f g g( a) a \barMaior
+    g f g a \mark\sipka g( f d) \barMin f( g f) f \barFinalis
+
+    g^\markup\rubrVelikAleluja a g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Kris -- tu;
+    on je Pán a Král pa -- nen.
+
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "invit1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 f g f g g( a) a \barMaior
+    g f g \mark\sipka g a g( f) f \barFinalis
+
+    g^\markup\rubrVelikAleluja a g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Kris -- tu;
+    on je Pán a Král pa -- nen.
+
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "invit1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 f g f g g( a) a \barMaior
+    \mark\sipka a a g f g( f d4.) f4( g f) f \barFinalis
+
+    g^\markup\rubrVelikAleluja a g( f) f \barFinalis
+  }
+  \addlyrics {
+    Pojď -- me, klaň -- me se Kris -- tu;
+    on je Pán a Král pa -- nen.
+
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant."
+    modus = "VI"
+    differentia = "F"
+    psalmus = ""
+    id = "invit1"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
     e4( f d f) f( e) \barMin f( g) a a g( f d e) e \barMaior
     f g g( a g4.) \barMin
     f4 e d( e) e \barFinalis
@@ -4631,6 +4727,7 @@
 
 \score {
   \relative c'' {
+    \zvyraznovacSedy
     \choralniRezim
     a4( c) a a g a a a a( f e) \barMaior
     a \[ a( c b \] \[ c d c) \] b a( g a) g( f) g \barMaior
@@ -4727,6 +4824,34 @@
     kte -- rou ti od vě -- ků \markup{\Dagger při} -- pra -- vil Pán.
 
     \markup{\Dagger při} -- pra -- vil Pán.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "ant. k Magnificat"
+    modus = "III"
+    differentia = "a"
+    psalmus = ""
+    id = "2ne-amag2"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    a4( c) a a g a a a a( f e) \barMaior
+    a \[ a( c b \] \[ c d c) \] b a( g a) g( f) g \barMaior
+    a a a a( b) g g \barMin
+    f e d d( e) \barFinalis
+
+    \mark\sipka f4^\markup\rubrVelikAleluja g f( e) e \barFinalis
+  }
+  \addlyrics {
+    Při -- stup, ne -- věs -- to Kris -- to -- va,
+    a při -- jmi ko -- ru -- nu,
+    kte -- rou ti od vě -- ků při -- pra -- vil Pán.
+
     A -- le -- lu -- ja.
   }
   \header {
