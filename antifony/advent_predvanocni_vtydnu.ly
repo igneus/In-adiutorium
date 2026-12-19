@@ -240,6 +240,7 @@
     k_to -- bě se u -- tí -- kám.
   }
   \header {
+    fons_externus = "srov. AR1912, 213"
     quid = "1. ant."
     modus = "IV alt"
     differentia = "A"
@@ -264,6 +265,7 @@
     ať se u -- ká -- ží spo -- leh -- li -- ví.
   }
   \header {
+    fons_externus = "srov. AR1912, 210"
     textus_approbatus = "Pane, odměň ty, kdo v tebe doufají,
     tvoji proroci ať se ukáží jako spolehliví."
     quid = "2. ant."
