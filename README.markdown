@@ -6,7 +6,7 @@ Liturgical music, mostly plainchant, engraved with LilyPond.
 Some pieces are arranged as booklets or books typeset using LaTeX.
 For further information see project homepage
 http://www.inadiutorium.cz
-(Czech only, with [summary in English](http://www.inadiutorium.cz/english.php))
+(Czech only, with [summary in English](http://www.inadiutorium.cz/english))
 
 ## License
 
