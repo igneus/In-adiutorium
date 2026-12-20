@@ -2550,7 +2550,7 @@
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     f4 a c c c( d) c a b( c) c \barMaior
     d c b c( b) a b g g \barMaior
@@ -2568,6 +2568,8 @@
     modus = "V"
     differentia = "a"
     psalmus = ""
+    placet = "i nadále se mi líbí, nahrazuji
+    čistě kvůli preferenci návaznosti na nápěv latinské předlohy"
     id = "predvanocni-zlm-so-a2"
     piece = \markup {\sestavTitulekBezZalmu}
   }
@@ -2592,6 +2594,83 @@
     a zplo -- dí spá -- su.
   }
   \header {
+    fons_externus = "srov. AR1912, 209"
+    quid = "2. ant."
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = ""
+    id = "predvanocni-zlm-so-a2"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c c c c d( e) d \barMin
+    d c d e d c d d \barMaior
+    d a d b c a( g) \mark\sipka a( g) \barMin
+    f( g) a c a a \barFinalis
+  }
+  \addlyrics {
+    Ro -- su dej -- te, ne -- be -- sa, shů -- ry,
+    ob -- la -- ka, spusť -- te déšť prá -- va;
+    ať se o -- tev -- ře ze -- mě
+    a zplo -- dí spá -- su.
+  }
+  \header {
+    fons_externus = "srov. AR1912, 209"
+    quid = "2. ant."
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = ""
+    id = "predvanocni-zlm-so-a2"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    g4 a c c c c c d( e) d \barMin
+    d c d e d c d d \barMaior
+    d a d b c a( g) a( g) \barMin
+    \mark\sipka f g a( c) a a \barFinalis
+  }
+  \addlyrics {
+    Ro -- su dej -- te, ne -- be -- sa, shů -- ry,
+    ob -- la -- ka, spusť -- te déšť prá -- va;
+    ať se o -- tev -- ře ze -- mě
+    a zplo -- dí spá -- su.
+  }
+  \header {
+    fons_externus = "srov. AR1912, 209"
+    quid = "2. ant."
+    modus = "IV alt"
+    differentia = "A"
+    psalmus = ""
+    id = "predvanocni-zlm-so-a2"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c'' {
+    \choralniRezim
+    g4 a c c c c c d( e) d \barMin
+    d c d e d c d d \barMaior
+    d a d b c a( g) a( g) \barMin
+    f g \mark\sipka a c( bes a4.) a4 \barFinalis
+  }
+  \addlyrics {
+    Ro -- su dej -- te, ne -- be -- sa, shů -- ry,
+    ob -- la -- ka, spusť -- te déšť prá -- va;
+    ať se o -- tev -- ře ze -- mě
+    a zplo -- dí spá -- su.
+  }
+  \header {
+    fons_externus = "srov. AR1912, 209"
     quid = "2. ant."
     modus = "IV alt"
     differentia = "A"
@@ -2616,6 +2695,7 @@
     a zplo -- dí spá -- su.
   }
   \header {
+    fons_externus = "srov. AR1912, 209"
     quid = "2. ant."
     modus = "IV alt"
     differentia = "A"

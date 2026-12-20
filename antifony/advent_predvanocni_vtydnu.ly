@@ -390,12 +390,12 @@
 }
 
 \score {
-  \relative c' {
+  \relative c'' {
     \choralniRezim
-    f4 a c c c( d) c a b( c) c \barMaior
-    d c b c( b) a b g g \barMaior
-    a4 f a c c b( c a) a \barMin
-    g a g f f \barFinalis
+    g4 a c c c c c d( e) d \barMin
+    d c d e d c d d \barMaior
+    d a d b c a( g) a( g) \barMin
+    f g a( c) a a \barFinalis
   }
   \addlyrics {
     Ro -- su dej -- te, ne -- be -- sa, shů -- ry,
@@ -404,9 +404,10 @@
     a zplo -- dí spá -- su.
   }
   \header {
+    fons_externus = "srov. AR1912, 209"
     quid = "2. ant."
-    modus = "V"
-    differentia = "a"
+    modus = "IV alt"
+    differentia = "A"
     psalmus = ""
     id = "predvanocni-zlm-so-a2"
     piece = \markup {\sestavTitulekBezZalmu}
