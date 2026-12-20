@@ -1358,7 +1358,7 @@ podobně.}
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4( f f e) f( d) e( d) c( d) \barMin
     d d d f e d e d c \barMaior
@@ -1367,6 +1367,41 @@ podobně.}
     a a g f f( e) d e d c \barMax
     c( f) \mark\sipka e f d d d( c a) \barMin
     c( d) f( e) c e d \barFinalis
+  }
+  \addlyrics {
+    Ó A -- dó -- naj,
+    vůd -- ce Iz -- ra -- e -- lo -- va do -- mu,
+    ty ses zje -- vil Moj -- ží -- šo -- vi
+    v_oh -- ni ho -- ří -- cí -- ho ke -- ře
+    a dals mu zá -- kon na Si -- na -- ji:
+    přijď a vy -- svo -- boď nás
+    s_ve -- li -- kou mo -- cí!
+  }
+  \header {
+    textus_approbatus = "Hospodine, vůdce Izraelova domu,
+    ty ses zjevil Mojžíšovi v ohni hořícího keře a dals mu zákon na Sinaji:
+    přijď a vysvoboď nás s velikou mocí!"
+    fons_externus = "volně podle AR1912, 206."
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "predvanocni-18-o"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    c4( f f e) f( d) e( d) c( d) \barMin
+    d d d f e d e d c \barMaior
+    d d a( d) d \bar "" e d d d
+    \bar "" e d e d d d \bar "" e( f) \[ g( a g \] \[ a bes a) \] \barMaior
+    a a g f f( e) d e d c \barMax
+    c( f) e f d d d( c a) \barMin
+    \mark\sipka c d f( c) e d \barFinalis
   }
   \addlyrics {
     Ó A -- dó -- naj,
@@ -2398,6 +2433,38 @@ podobně.}
     a g f d( e) \mark\sipka d( c) c \barMax
     c( f) e f d d( c a) a \barMaior
     c( d) f c e d \barFinalis
+  }
+  \addlyrics {
+    Ó E -- ma -- nu -- e -- li,
+    krá -- li náš a zá -- ko -- no -- dár -- ce,
+    na te -- be če -- ka -- jí ná -- ro -- dy,
+    a -- bys je za -- chrá -- nil:
+    přijď a dej nám spá -- su,
+    Pa -- ne, náš Bo -- že!
+  }
+  \header {
+    textus_approbatus = "Emanueli, králi náš a zákonodárce,
+    na tebe čekají národy, abys je zachránil:
+    přijď a dej nám spásu, Pane, náš Bože!"
+    fons_externus = "volně podle AR1912, 208."
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "predvanocni-23-o"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c( f f e) f d e( d) c( d) d \barMin
+    d( e) d d d e( f) d e d c \barMaior
+    d d d a( d) d d e f \[ g( a g \] \[ a bes a) \] \barMaior
+    a g f d( e) d( c) c \barMax
+    c( f) e f d d( c a) a \barMaior
+    \mark\sipka c d f( c) e d \barFinalis
   }
   \addlyrics {
     Ó E -- ma -- nu -- e -- li,

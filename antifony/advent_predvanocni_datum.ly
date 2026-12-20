@@ -87,7 +87,7 @@
     \bar "" e d e d d d \bar "" e( f) \[ g( a g \] \[ a bes a) \] \barMaior
     a a g f f( e) d e d c \barMax
     c( f) e f d d d( c a) \barMin
-    c( d) f( e) c e d \barFinalis
+    c d f( c) e d \barFinalis
   }
   \addlyrics {
     Ó A -- dó -- naj,
