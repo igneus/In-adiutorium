@@ -50,8 +50,8 @@
 \score {
   \relative c' {
     \choralniRezim
-    d4 f f e f d( c) c \barMaior
-    bes c d( f) f e c e d \barFinalis
+    d4 f f g f e( f d) d( c) \barMaior
+    d f f( g) g \barMin f d e d \barFinalis
   }
   \addlyrics {
     Hle, při -- šla pl -- nost ča -- su:
@@ -62,8 +62,6 @@
     modus = "II"
     differentia = "D"
     psalmus = "Flp 2"
-    placet = "2 o plnosti času zpívá tak jaksi mimochodem až znuděně,
-    jako by to byla nějaká podružná všední věc"
     id = "ne-1ne-a3"
     piece = \markup {\sestavTitulek}
   }
@@ -184,7 +182,7 @@
 \score {
   \relative c'' {
     \choralniRezim
-    g f g( a) g g \barMin a g a c b( a) a \barMaior
+    g f g g( a) a \barMin a g a( c) b a( g) a \barMaior
     a b c b c c \barMin b c a g g \barMax
     g( a g d) g( a) a \barMin c d c a g \barMin
     f f f( g) g \barFinalis
@@ -201,7 +199,7 @@
     differentia = "G"
     psalmus = "Žalm 112"
     id = "ne-2ne-a2"
-    fial = "fial://antifony/advent_tyden3.ly#ne-rch-a2?konec=32"
+    fial = "fial://antifony/advent_tyden3.ly#ne-rch-a2?cast=2-7"
     piece = \markup {\sestavTitulek}
   }
 }

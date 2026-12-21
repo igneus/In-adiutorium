@@ -285,7 +285,7 @@
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     d4 f f e f d( c) c \barMaior
     bes c d( f) f e c e d \barFinalis
@@ -299,6 +299,8 @@
     modus = "II"
     differentia = "D"
     psalmus = "Flp 2"
+    placet = "2 o plnosti času zpívá tak jaksi mimochodem až znuděně,
+    jako by to byla nějaká podružná všední věc"
     id = "ne-1ne-a3"
     piece = \markup {\sestavTitulek}
   }
@@ -406,9 +408,90 @@
 
 \score {
   \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    d4 f f g f e( f d) \mark\sipka d( c) \barMaior
+    d f f( g) g \barMin f d e d \barFinalis
+  }
+  \addlyrics {
+    Hle, při -- šla pl -- nost ča -- su:
+    Bůh nám po -- slal své -- ho Sy -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "II"
+    differentia = "D"
+    psalmus = "Flp 2"
+    id = "ne-1ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
     \choralniRezim
     d4 d( f) f \barMin g f g( a g) g \barMaior
     a a g( f d e) e( d) \barMin c( d) e d d \barFinalis
+  }
+  \addlyrics {
+    Hle, při -- šla pl -- nost ča -- su:
+    Bůh nám po -- slal své -- ho Sy -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "I"
+    differentia = "D"
+    psalmus = "Flp 2"
+    id = "ne-1ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 d( a' bes a) a \barMin a( c) g a( g f) g \barMaior
+    a g f( d) d \barMin d( e) c c( d) d \barFinalis
+  }
+  \addlyrics {
+    Hle, při -- šla pl -- nost ča -- su:
+    Bůh nám po -- slal své -- ho Sy -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "I"
+    differentia = "D"
+    psalmus = "Flp 2"
+    id = "ne-1ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 d( a' bes a) a \barMin a( c) g a( g f) g \barMaior
+    a \mark\sipka a g( f) e( d) \barMin d( e) c c( d) d \barFinalis
+  }
+  \addlyrics {
+    Hle, při -- šla pl -- nost ča -- su:
+    Bůh nám po -- slal své -- ho Sy -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "I"
+    differentia = "D"
+    psalmus = "Flp 2"
+    id = "ne-1ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    d4 f f g f a( g) g \barMaior
+    a g f( g d) d \barMin d( e) c c( d) d \barFinalis
   }
   \addlyrics {
     Hle, při -- šla pl -- nost ča -- su:
@@ -438,6 +521,26 @@
     quid = "3. ant."
     modus = "VIII"
     differentia = "c"
+    psalmus = "Flp 2"
+    id = "ne-1ne-a3"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    f4 g( f a g) g \barMin a( bes) a g( f) d( c) \barMaior
+    c d d( f) f \barMin g( a) g f f \barFinalis
+  }
+  \addlyrics {
+    Hle, při -- šla pl -- nost ča -- su:
+    Bůh nám po -- slal své -- ho Sy -- na.
+  }
+  \header {
+    quid = "3. ant."
+    modus = "VI"
+    differentia = "F"
     psalmus = "Flp 2"
     id = "ne-1ne-a3"
     piece = \markup {\sestavTitulek}
@@ -1149,7 +1252,7 @@
 
 \score {
   \relative c'' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     g f g( a) g g \barMin a g a c b( a) a \barMaior
     a b c b c c \barMin b c a g g \barMax
@@ -1194,6 +1297,32 @@
     psalmus = "Žalm 112"
     id = "ne-2ne-a2"
     fial = "fial://antifony/advent_tyden3.ly#ne-rch-a2?cast&upraveno"
+    piece = \markup {\sestavTitulek}
+  }
+}
+
+\score {
+  \relative c'' {
+    \zvyraznovacModry
+    \choralniRezim
+    g f \mark\sipka g g( a) a \barMin a g a( c) b a( g) a \barMaior
+    a b c b c c \barMin b c a g g \barMax
+    g( a g d) g( a) a \barMin c d c a g \barMin
+    f f f( g) g \barFinalis
+  }
+  \addlyrics {
+    Co je kři -- vé -- ho, ať je na -- rov -- ná -- no,
+    ces -- ty hr -- bo -- la -- té ať se u -- hla -- dí.
+    Přijď, Pa -- ne, a ne -- pro -- dlé -- vej.
+    A -- le -- lu -- ja.
+  }
+  \header {
+    quid = "2. ant."
+    modus = "VIII"
+    differentia = "G"
+    psalmus = "Žalm 112"
+    id = "ne-2ne-a2"
+    fial = "fial://antifony/advent_tyden3.ly#ne-rch-a2?cast=2-7"
     piece = \markup {\sestavTitulek}
   }
 }
