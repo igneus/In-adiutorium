@@ -118,6 +118,7 @@
     \textRespDoxologie
   }
   \header {
+    fons_externus = "srov. AR1912, 15"
     quid = "resp."
     modus = "IV"
     id = "ne-rch"
@@ -151,6 +152,7 @@
     \textRespDoxologie
   }
   \header {
+    fons_externus = "srov. AR1912, 15"
     quid = "resp."
     modus = "IV"
     id = "ne-rch"
@@ -183,6 +185,40 @@
     \textRespDoxologie
   }
   \header {
+    fons_externus = "srov. AR1912, 15"
+    quid = "resp."
+    modus = "IV"
+    id = "ne-rch"
+    piece = \markup {\sestavTitulekResp}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+
+    % R
+    \neviditelna f
+    f4 f f f f f d e( f) g \barMax
+    e f d f f e \barFinalis
+    % V
+    \neviditelna e
+    c \mark\sipka d( f) f f f( d) e f g \barMax
+    % R
+    e f d f f e \barFinalis
+    % Slava
+    \respIVdoxologie \barFinalis
+  }
+  \addlyrics {
+    \Response Kris -- te, Sy -- nu ži -- vé -- ho Bo -- ha,_*
+    smi -- luj se nad ná -- mi.
+
+    \Verse Ty, na kte -- ré -- ho če -- ká -- me,_*
+    smi -- luj se nad ná -- mi.
+    \textRespDoxologie
+  }
+  \header {
+    fons_externus = "srov. AR1912, 15"
     quid = "resp."
     modus = "IV"
     id = "ne-rch"
@@ -215,6 +251,7 @@
     \textRespDoxologie
   }
   \header {
+    fons_externus = "srov. AR1912, 15"
     quid = "resp."
     modus = "IV"
     id = "ne-rch"
@@ -247,6 +284,7 @@
     \textRespDoxologie
   }
   \header {
+    fons_externus = "srov. AR1912, 15"
     quid = "resp."
     modus = "IV"
     id = "ne-rch"
