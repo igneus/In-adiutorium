@@ -1857,7 +1857,7 @@ podobně.}
 
 \score {
   \relative c' {
-    \zvyraznovacModry
+    \zvyraznovacSedy
     \choralniRezim
     c4( f f e) f d e( d) c( d) d \barMin
     d d( e) d d f e d e d c \barMaior
@@ -1873,6 +1873,118 @@ podobně.}
     a žez -- lo Iz -- ra -- e -- lo -- va do -- mu,
     když ty o -- te -- vřeš, ni -- kdo už ne -- za -- vře,
     když ty za -- vřeš, ni -- kdo ne -- o -- te -- vře;
+    přijď a vy -- veď ze ža -- lá -- ře
+    spou -- ta -- né -- ho,
+    kte -- rý se -- dí v_tem -- no -- tě
+    a ve stí -- nu smr -- ti!
+  }
+  \header {
+    textus_approbatus = "Klíči Davidův a žezlo Izraelova domu,
+    když ty otevřeš, nikdo už nezavře, když ty zavřeš, nikdo už neotevře;
+    přijď a vyveď ze žaláře spoutaného, jenž sedí v temnotě a ve stínu smrti!"
+    fons_externus = "volně podle AR1912, 206."
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "predvanocni-20-o"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \choralniRezim
+    c4( f f e) f d e( d) c( d) d \barMin
+    d d( e) d d f e d e d c \barMaior
+    d d a( d) d d e d d e f \[ g( a g \] \[ a bes a) \] \barMaior
+    a a g f f \mark\sipka f d e d( c) c \barMax
+    c( f) e f d e d c( d) d \barMin
+    d e d( c) c \barMaior
+    f e f d e( d) c( d) d( c a) \barMaior
+    c( d) f e c c( e) d \barFinalis
+  }
+  \addlyrics {
+    Ó klí -- či Da -- vi -- dův
+    a žez -- lo Iz -- ra -- e -- lo -- va do -- mu,
+    když ty o -- te -- vřeš, ni -- kdo už ne -- za -- vře,
+    když ty za -- vřeš, ni -- kdo ne -- o -- te -- vře;
+    přijď a vy -- veď ze ža -- lá -- ře
+    spou -- ta -- né -- ho,
+    kte -- rý se -- dí v_tem -- no -- tě
+    a ve stí -- nu smr -- ti!
+  }
+  \header {
+    textus_approbatus = "Klíči Davidův a žezlo Izraelova domu,
+    když ty otevřeš, nikdo už nezavře, když ty zavřeš, nikdo už neotevře;
+    přijď a vyveď ze žaláře spoutaného, jenž sedí v temnotě a ve stínu smrti!"
+    fons_externus = "volně podle AR1912, 206."
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "predvanocni-20-o"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\markup\justify{
+  (o slabiku blíž oficiálnímu textu)
+}
+\score {
+  \relative c' {
+    \choralniRezim
+    c4( f f e) f d e( d) c( d) d \barMin
+    d d( e) d d f e d e d c \barMaior
+    d d a( d) d d e d d e f \[ g( a g \] \[ a bes a) \] \barMaior
+    a a g f f f \mark\sipka e d e d( c) c \barMax
+    c( f) e f d e d c( d) d \barMin
+    d e d( c) c \barMaior
+    f e f d e( d) c( d) d( c a) \barMaior
+    c( d) f e c c( e) d \barFinalis
+  }
+  \addlyrics {
+    Ó klí -- či Da -- vi -- dův
+    a žez -- lo Iz -- ra -- e -- lo -- va do -- mu,
+    když ty o -- te -- vřeš, ni -- kdo už ne -- za -- vře,
+    když ty za -- vřeš, ni -- kdo už ne -- o -- te -- vře;
+    přijď a vy -- veď ze ža -- lá -- ře
+    spou -- ta -- né -- ho,
+    kte -- rý se -- dí v_tem -- no -- tě
+    a ve stí -- nu smr -- ti!
+  }
+  \header {
+    textus_approbatus = "Klíči Davidův a žezlo Izraelova domu,
+    když ty otevřeš, nikdo už nezavře, když ty zavřeš, nikdo už neotevře;
+    přijď a vyveď ze žaláře spoutaného, jenž sedí v temnotě a ve stínu smrti!"
+    fons_externus = "volně podle AR1912, 206."
+    quid = "ant. k Magnificat"
+    modus = "II"
+    differentia = "D"
+    psalmus = "Magnificat"
+    id = "predvanocni-20-o"
+    piece = \markup {\sestavTitulekBezZalmu}
+  }
+}
+
+\score {
+  \relative c' {
+    \zvyraznovacModry
+    \choralniRezim
+    c4( f f e) f d e( d) c( d) d \barMin
+    d d( e) d d f e d e d c \barMaior
+    d d a( d) d d e d d e f \[ g( a g \] \[ a bes a) \] \barMaior
+    a a g f f f \mark\sipka d e f d( c) c \barMax
+    c( f) e f d e d c( d) d \barMin
+    d e d( c) c \barMaior
+    f e f d e( d) c( d) d( c a) \barMaior
+    c( d) f e c c( e) d \barFinalis
+  }
+  \addlyrics {
+    Ó klí -- či Da -- vi -- dův
+    a žez -- lo Iz -- ra -- e -- lo -- va do -- mu,
+    když ty o -- te -- vřeš, ni -- kdo už ne -- za -- vře,
+    když ty za -- vřeš, ni -- kdo už ne -- o -- te -- vře;
     přijď a vy -- veď ze ža -- lá -- ře
     spou -- ta -- né -- ho,
     kte -- rý se -- dí v_tem -- no -- tě

@@ -199,7 +199,7 @@
     c4( f f e) f d e( d) c( d) d \barMin
     d d( e) d d f e d e d c \barMaior
     d d a( d) d d e d d e f \[ g( a g \] \[ a bes a) \] \barMaior
-    a a g f f e d e d( c) c \barMax
+    a a g f f f d e f d( c) c \barMax
     c( f) e f d e d c( d) d \barMin
     d e d( c) c \barMaior
     f e f d e( d) c( d) d( c a) \barMaior
@@ -209,7 +209,7 @@
     Ó klí -- či Da -- vi -- dův
     a žez -- lo Iz -- ra -- e -- lo -- va do -- mu,
     když ty o -- te -- vřeš, ni -- kdo už ne -- za -- vře,
-    když ty za -- vřeš, ni -- kdo ne -- o -- te -- vře;
+    když ty za -- vřeš, ni -- kdo už ne -- o -- te -- vře;
     přijď a vy -- veď ze ža -- lá -- ře
     spou -- ta -- né -- ho,
     kte -- rý se -- dí v_tem -- no -- tě
